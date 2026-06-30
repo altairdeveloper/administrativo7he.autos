@@ -12,8 +12,10 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const WA = (msg: string) =>
-  `https://wa.me/5515981871744?text=${encodeURIComponent(msg)}`;
+// WhatsApp click-to-chat short link. The /message/<code> form does not accept a
+// prefilled text param, so the message argument is kept only for call-site clarity.
+const WA_LINK = "https://wa.me/message/ZA3RMPWUSHHYM1";
+const WA = (_msg?: string) => WA_LINK;
 
 const nav = [
   { label: "Início", href: "#top" },
